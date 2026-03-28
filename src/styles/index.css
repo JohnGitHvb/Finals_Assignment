@@ -22,9 +22,15 @@
 body {
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
     Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  line-height: 1.6;
+}
+
+/* Theme wrapper — applies bg/text from active theme's CSS variables */
+.min-h-screen {
+  min-height: 100vh;
   background-color: var(--color-bg);
   color: var(--color-text);
-  line-height: 1.6;
+  transition: background-color 0.25s ease, color 0.25s ease;
 }
 
 .main-content {
@@ -67,4 +73,43 @@ body {
 .btn-secondary:hover {
   background-color: var(--color-primary);
   color: #ffffff;
+}
+
+/* ─── Theme: Midnight ─────────────────────────────────────────── */
+.theme-midnight {
+  --color-bg:           #0f0f1a;
+  --color-surface:      #1a1a2e;
+  --color-primary:      #7c6af7;
+  --color-primary-hover:#6a58e0;
+  --color-text:         #e2e2f0;
+  --color-text-muted:   #9090b0;
+  --color-border:       #2e2e4a;
+  --shadow:             0 1px 3px rgba(0, 0, 0, 0.5);
+  --shadow-md:          0 4px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* ─── Theme: Emerald ──────────────────────────────────────────── */
+.theme-emerald {
+  --color-bg:           #f0faf4;
+  --color-surface:      #ffffff;
+  --color-primary:      #059669;
+  --color-primary-hover:#047857;
+  --color-text:         #064e3b;
+  --color-text-muted:   #6b7280;
+  --color-border:       #a7f3d0;
+  --shadow:             0 1px 3px rgba(5, 150, 105, 0.1);
+  --shadow-md:          0 4px 6px rgba(5, 150, 105, 0.08);
+}
+
+/* ─── Theme: Solarized ────────────────────────────────────────── */
+.theme-solarized {
+  --color-bg:           #fdf6e3;
+  --color-surface:      #eee8d5;
+  --color-primary:      #cb4b16;
+  --color-primary-hover:#a33810;
+  --color-text:         #073642;
+  --color-text-muted:   #586e75;
+  --color-border:       #d3c9a8;
+  --shadow:             0 1px 3px rgba(203, 75, 22, 0.1);
+  --shadow-md:          0 4px 6px rgba(203, 75, 22, 0.08);
 }
